@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Quotes Generator</title>
+    <link rel="stylesheet" href="project2.css">
+    <script src="project2.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>✨ Daily Inspiration</h1>
+        <button id="themeBtn">🌙 Dark Mode</button>
+    </header>
+
+    <main class="container">
+        <h2>Find Your Daily Motivation</h2>
+
+        <select id="category">
+            <option value="Motivation">Motivation</option>
+            <option value="Success">Success</option>
+            <option value="Life">Life</option>
+            <option value="Love">Love</option>
+            <option value="Friendship">Friendship</option>
+        </select>
+
+        <div class="quote-card">
+            <div class="quote-icon">❝</div>
+            <p id="quote">Believe in yourself and never give up.</p>
+            <h4 id="author">— Daily Inspiration</h4>
+            <p id="quoteCount"></p>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn">⬅ Previous</button>
+            <button id="nextBtn">Next ➡</button>
+        </div>
+
+        <div class="settings">
+            <label for="timer">Auto Play Interval:</label>
+            <select id="timer">
+                <option value="5">5 Seconds</option>
+                <option value="10" selected>10 Seconds</option>
+                <option value="30">30 Seconds</option>
+                <option value="60">60 Seconds</option>
+            </select>
+        </div>
+
+        <div class="actions">
+            <button id="playBtn">▶ Auto Play</button>
+            <button id="voiceBtn">🔊 Read Quote</button>
+            <button id="copyBtn">📋 Copy Quote</button>
+        </div>
+
+        <p id="status">Choose a category and enjoy your quotes!</p>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ | Daily Quotes Generator</p>
+    </footer>
+</body>
+</html>

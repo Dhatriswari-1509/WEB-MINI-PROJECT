@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #fce7f3);
+    color: #333;
+    min-height: 100vh;
+    transition: 0.4s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(255,255,255,0.7);
+}
+
+header h1 {
+    color: #7c3aed;
+    font-size: 25px;
+}
+
+button, select {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button {
+    background: #7c3aed;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5b21b6;
+    transform: translateY(-2px);
+}
+
+.container {
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.container h2 {
+    margin-bottom: 25px;
+    color: #6d28d9;
+}
+
+#category {
+    width: 220px;
+    background: white;
+    margin-bottom: 30px;
+}
+
+.quote-card {
+    background: white;
+    padding: 45px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+.quote-icon {
+    font-size: 50px;
+    color: #a78bfa;
+}
+
+#quote {
+    font-size: 25px;
+    line-height: 1.6;
+    margin: 15px 0;
+    color: #333;
+}
+
+#author {
+    color: #7c3aed;
+    margin-top: 20px;
+}
+
+#quoteCount {
+    margin-top: 15px;
+    color: gray;
+}
+
+.controls, .actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.settings {
+    margin: 25px 0;
+}
+
+.settings label {
+    margin-right: 10px;
+}
+
+#status {
+    color: #7c3aed;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+
+/* Dark Theme */
+
+body.dark {
+    background: linear-gradient(135deg, #111827, #312e81);
+    color: white;
+}
+
+body.dark header {
+    background: #1f2937;
+}
+
+body.dark .quote-card {
+    background: #1f2937;
+}
+
+body.dark #quote {
+    color: white;
+}
+
+body.dark .container h2,
+body.dark footer {
+    color: white;
+}
+
+body.dark #category,
+body.dark #timer {
+    background: #374151;
+    color: white;
+}
+
+body.dark #status {
+    color: #c4b5fd;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 18px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container {
+        margin: 25px auto;
+    }
+
+    #quote {
+        font-size: 21px;
+    }
+
+    .settings label {
+        display: block;
+        margin-bottom: 10px;
+    }
+}
